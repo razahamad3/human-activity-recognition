@@ -1,0 +1,25 @@
+{
+  "dataset": "UCI Human Activity Recognition Using Smartphones",
+  "train_samples": 7352,
+  "test_samples": 2947,
+  "n_features": 561,
+  "models": {
+    "SVM (RBF)": {
+      "accuracy": 0.9549,
+      "macro_f1": 0.954
+    },
+    "Random Forest": {
+      "accuracy": 0.9287,
+      "macro_f1": 0.9271
+    },
+    "MLP (128, 64)": {
+      "accuracy": 0.9444,
+      "macro_f1": 0.9442
+    },
+    "Hybrid Ensemble (soft voting)": {
+      "accuracy": 0.9549,
+      "macro_f1": 0.9541
+    }
+  },
+  "best_model": "SVM (RBF)"
+}
